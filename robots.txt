@@ -1,2 +1,13 @@
+# Link preview bots only; search engines stay blocked
+User-agent: Twitterbot
+User-agent: facebookexternalhit
+User-agent: WhatsApp
+User-agent: TelegramBot
+User-agent: Discordbot
+User-agent: Slackbot
+User-agent: LinkedInBot
+User-agent: Snapchat
+Allow: /
+
 User-agent: *
 Disallow: /
